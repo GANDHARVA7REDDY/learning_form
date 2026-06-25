@@ -11,7 +11,7 @@ async function connectDB() {
     try {
 
         await mongoose.connect(
-            "mongodb+srv://admin:Reddy53@cluster0.odrquxr.mongodb.net/?appName=Cluster0"
+            "mongodb+srv://admin:#######@cluster0.odrquxr.mongodb.net/?appName=Cluster0"
         );
 
         console.log("MongoDB Connected");
